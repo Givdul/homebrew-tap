@@ -1,6 +1,6 @@
 cask "zones" do
-  version "1.4,5"
-  sha256 "ec5cf652d74120bfc6cfe51a65c219dffea52fdea19685e4aaceaa410deee1b2"
+  version "1.5,6"
+  sha256 "8d41ff295f581145df10f89ace15b92a54b544f0b108e59d6a078883b11e4c71"
 
   url "https://apps.givdul.com/zones/updates/Zones-#{version.csv.first}-#{version.csv.second}.zip"
   name "Zones"
