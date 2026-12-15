@@ -1,6 +1,6 @@
 cask "shot" do
-  version "1.3,4"
-  sha256 "52c5b8eab78a3d829ead7c05fd85996fe360eca0b29f4b0a402f4166f740ce43"
+  version "1.4,5"
+  sha256 "08b686370c432ebc944b5d1515c7a6dabf725f85589c8b03b9da9790ef25dc66"
 
   url "https://apps.givdul.com/shot/updates/Shot-#{version.csv.first}-#{version.csv.second}.zip"
   name "Shot"
